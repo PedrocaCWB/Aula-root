@@ -1,0 +1,9 @@
+:root{
+    --background-color-container:lightgray;
+    --background-color-header:lightgreen;
+    --background-color-content:lightblue;
+    --background-color-footer:lightcoral;
+    --font-title:20px;
+    --font-subtitle:15px;
+    --font-text:10px;
+}
